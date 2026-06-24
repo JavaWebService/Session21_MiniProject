@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: medicine-management-auth-refresh-revoke
+  profiles:
+    active: h2
+
+server:
+  port: 8080
+
+app:
+  jwt:
+    secret: c3VwZXItc2VjdXJlLWFjY2Vzcy10b2tlbi1rZXktZm9yLXNlc3Npb24yMQ==
+    access-token-expiration-ms: 900000
+    refresh-token-expiration-ms: 604800000
